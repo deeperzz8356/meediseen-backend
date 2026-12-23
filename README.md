@@ -1,6 +1,8 @@
 # MediSeen Backend
 
-FastAPI-based medical image diagnostic backend for the MediSeen Android app.
+FastAPI-based medical image analysis backend for the MediSeen Android app.
+
+**Status:** Prototype; setup and clinical performance have not been independently validated. Not a substitute for professional medical advice.
 
 ## Features
 
@@ -16,8 +18,11 @@ FastAPI-based medical image diagnostic backend for the MediSeen Android app.
 ### Local Development
 
 ```bash
+# From the repository root
+cd backend
+
 # Install dependencies
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 
 # Set up environment variables
 export GEMINI_API_KEY="your-key"
@@ -127,4 +132,4 @@ Built for Hackverse 2.0 hackathon.
 For issues:
 1. Check [ANDROID_DEPLOYMENT_GUIDE.md](ANDROID_DEPLOYMENT_GUIDE.md) troubleshooting section
 2. Review Render logs: `render.com` dashboard
-3. Test locally: `python -m uvicorn main:app --reload`
+3. From `backend/`, test locally: `python -m uvicorn main:app --reload`
